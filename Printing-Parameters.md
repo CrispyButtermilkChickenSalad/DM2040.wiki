@@ -2,9 +2,9 @@
 These parts undergo a lot of stress during their life cycles. Hence the parts have been designed to utilise the maximum potential of the material and the manufacturing process, in an effort to reduce unnecessary creep and fatigue.
 
 ### Printing Orientation
-![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/4adf4a1e5a49dfc2ba9d8984884ee7048a4ebd82/Gallery/printing%20orientation.png)
+![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/e41edf03bc3954e4327b2e79b0b80d23e8b0d404/Gallery/printing%20orientation.png)
 
-*'left' is on the left, 2x belt clips in the middle, and 'right' is on the right*
+*'left' is on the left, 2x belt clips and limit switch mount in the middle, and 'right' is on the right*
 
 ### Printing Parameters
 - Recommended Material: ABS, PETG (if not in an enclosure) and etc. (Absolutely no PLA)
