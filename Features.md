@@ -2,7 +2,7 @@
 The DM2040 was made with ease of installation of the linear rails in mind, hence the rails and the extrusion are both the same length. The motors attach rigidly to the wider 40mm areas of contact of the extrusion, allowing one 20mm side to mount the MGN12 rail and the other to mount to whatever else you need. This results in less hassle when calculating what length rail you need, its the exact same as the extrusion it sits on!
 
 ## Space Efficiency
-The DM2040 uses the least amount of space possible to cut down on its footprint hence increasing its rigidity. This is demonstrated by the highly constrained belt path below.
+The DM2040 uses the least amount of space possible to cut down on its footprint hence increasing its rigidity. This is demonstrated by the highly constrained belt path below. The constrained path also increases the teeth engagement between the timing pully and the belt, further reducing slippage caused by high speeds.
 
 ![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/582a0eb96f6ab20bcc049c5c84d8379a6965d389/Gallery/belt%20path.png)
 ![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/a7e898b0497d2c88d8c295e52900766f7a1d1df8/Gallery/cross%20section%20analysis.png)
