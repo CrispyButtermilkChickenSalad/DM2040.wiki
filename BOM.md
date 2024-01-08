@@ -1,4 +1,4 @@
-# BOM
+# BOM Explanation
 This BOM is specified for one full DM2040, which includes 2 motor mounts (As the name implies). The BOM is split into 2 sections: **quantitative** and **qualitative**. 
 
 **Specified hardware** is numerically the same for each DM2040 build , and shouldn't deviate much from build to build (unless you want the highest quality hardware).
