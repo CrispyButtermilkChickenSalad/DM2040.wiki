@@ -17,4 +17,4 @@ Whilst compatibility leaves a lot of room to be desired when it comes to fully c
 ![](https://ae01.alicdn.com/kf/S2f6f6906f59d40ed96f339db213e6c9eL.jpg)
 ![](https://ae01.alicdn.com/kf/H3002d8b2a067423faaa085fa44b79b7aZ.jpg)
 
-Thus, in terms of off-the-shelf options for mounting, it supports bed sizes of 150mm<sup>2</sup>, 180mm<sup>2</sup> and 235mm<sup>2</sup>. Links to these bed can be found in the [DM2040 BOM](https://github.com/CrispyButtermilkChickenSalad/DM2040/wiki/BOM).
+Thus, in terms of off-the-shelf options for mounting, it supports bed sizes of 150mm<sup>2</sup>, 180mm<sup>2</sup> and 235mm<sup>2</sup>. Links to these bed can be found in the [DM2040 BOM](https://github.com/CrispyButtermilkChickenSalad/DM2040/wiki/BOM). Alternatively, a template is included in the STEP file in the CAD folder to create your custom mounting solution.
