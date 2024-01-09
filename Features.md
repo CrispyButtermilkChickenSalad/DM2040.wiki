@@ -11,6 +11,13 @@ This is paired with inline tensioners on both motor mounts, which adjust the ten
 
 ![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/a7e898b0497d2c88d8c295e52900766f7a1d1df8/Gallery/tensioner.png)
 
+## Pulley Alignment
+Pulley alignment is critical when adding additional motors to pre-existing motion systems based on timing belts. Failure to properly align the pulleys with each other will cause additional wear to components, leading to early failure of the system. Stepper motors exacerbate this issue as stepper motors move to the closest step when powered, hence the need for an access point to adjust the pulleys as seen below.
+
+![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/8c22e99859837c921b8dc80bbe97e31bd33ea6f5/Gallery/pulley%20alignment.png)
+
+To properly align the pulley, go to the [Assembly Guide](https://github.com/CrispyButtermilkChickenSalad/DM2040/wiki/Assembly-Guide)
+
 ## Compatibility
 Whilst compatibility leaves a lot of room to be desired when it comes to fully custom uses of the DM2040 as its main purpose is a Y-axis upgrade, it has compatibility with some notable pre-made components (sourced on AliExpress). 
 
