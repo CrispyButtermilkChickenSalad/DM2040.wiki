@@ -33,4 +33,6 @@ This BOM is specified for one full DM2040, which includes 2 motor mounts (As the
 
 
 # Note
+Some links here do not redirect you specifically to the specified hardware listed in the BOM due to the seller providing multiple items. Always double check what you're buying is what you need.
+
 All links provided here are affiliate links, meaning I will get a small kickback from your purchase if you purchase from the links **at no additional cost to you**. If you are uncomfortable with this, feel free to source your own parts, nothing held against you.
