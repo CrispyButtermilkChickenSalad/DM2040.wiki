@@ -2,7 +2,7 @@
 These parts undergo a lot of stress during their life cycles. Hence the parts have been designed to utilise the maximum potential of the material and the manufacturing process, in an effort to reduce unnecessary creep and fatigue.
 
 ### Printing Orientation
-![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/e41edf03bc3954e4327b2e79b0b80d23e8b0d404/Gallery/printing%20orientation.png)
+![](https://github.com/CrispyButtermilkChickenSalad/DM2040/blob/938aac872b61ee5c5cdc3e4737fece7d25709592/Gallery/printing%20orientation.png)
 
 *'left' is on the left, 2x belt clips and limit switch mount in the middle, and 'right' is on the right*
 
